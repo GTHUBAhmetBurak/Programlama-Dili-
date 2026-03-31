@@ -1,0 +1,7 @@
+tvz> deg x = 10;
+  .. deg y = 20;
+  .. deg sonuc = x + y;
+  .. yaz(sonuc);
+  .. calistir
+30
+tvz>
